@@ -1,0 +1,1701 @@
+{
+  "entities": {
+    "invariant.content_raw_memory_safe": {
+      "verifier_symbols": {
+        "crates::typst-library::src::foundations::content::raw::tests::test_miri": {
+          "file": "crates/typst-library/src/foundations/content/raw.rs",
+          "signature_hash": "d12e461a95afd5b033ea31c0889626b22937845d1dfb5d9dfed2e3cf87442a52",
+          "body_hash": "953e531ea90df937296f4812f3c4ce971c03c703118916ea1b6911bb6be2a6d2"
+        }
+      }
+    },
+    "invariant.cyclic_imports_rejected": {
+      "verifier_files": {
+        "tests/suite/scripting/import.typ": {
+          "content_hash": "6e7d4bfeca4d75925b015ec12b1cfa0aeed94e9d59f061166d2f6426cecb3037"
+        }
+      }
+    },
+    "invariant.delayed_errors_promoted_after_final_iteration": {
+      "verifier_files": {
+        "tests/suite/introspection/convergence.typ": {
+          "content_hash": "6a76d638f5c8c00a6850af5d826f5cf3e6e3067609cf35b8bf3aaeb69df242e4"
+        }
+      }
+    },
+    "invariant.file_slot_bom_isolated": {
+      "verifier_symbols": {
+        "crates::typst-kit::src::files::tests::test_file_store_bom": {
+          "file": "crates/typst-kit/src/files.rs",
+          "signature_hash": "b15100c1eecfe6fadd791d3bed6d8462603822c5fddae175b3197fec3252bd19",
+          "body_hash": "ff947fd3f540cfbf9ed153393e9a243af7fc5cda6798e0a7af36728be3c07661"
+        },
+        "crates::typst-kit::src::files::tests::test_file_store_storage_reuse": {
+          "file": "crates/typst-kit/src/files.rs",
+          "signature_hash": "48fb3b9b1b55dd838c07d4283954c71188cba6f521f0c7c5b695d8b587482374",
+          "body_hash": "01ad7cf582344b93414056f665e1d6fc2f82d9e28ff281eeed76e92a45796c81"
+        }
+      }
+    },
+    "invariant.fs_root_path_containment": {
+      "verifier_symbols": {
+        "crates::typst-cli::tests::smoke::test_path_project_root": {
+          "file": "crates/typst-cli/tests/smoke.rs",
+          "signature_hash": "e2aee66513f4292cf0e7bc41ffaf68b81d82f0baf02bc638320d7174f9fa7204",
+          "body_hash": "31621d74a7ee801026e8c3a3f2fddda250c67473f2be693c045df4b5da2a9527"
+        },
+        "crates::typst-cli::tests::smoke::test_path_to_package": {
+          "file": "crates/typst-cli/tests/smoke.rs",
+          "signature_hash": "397a0fd0af5b54d3d673421729db95b139a3c8c85f845ec2643720414f47179a",
+          "body_hash": "9b61b4485df36d5e2fc281fa0145a7b912ece336a24cbb96bc52b3532f9c69ec"
+        },
+        "crates::typst-cli::tests::smoke::test_template_path_escapes": {
+          "file": "crates/typst-cli/tests/smoke.rs",
+          "signature_hash": "b1efd1a314dbd9100f77f974472405fe8e6e5cdee002d74c8c9be7e173dd6589",
+          "body_hash": "606dcb35ad2fc6421a8e06f8dc67fd3ee09e788bf481a9c53d54e9bc11e18c4a"
+        }
+      }
+    },
+    "invariant.introspection_iterations_bounded": {
+      "verifier_files": {
+        "tests/suite/introspection/convergence.typ": {
+          "content_hash": "6a76d638f5c8c00a6850af5d826f5cf3e6e3067609cf35b8bf3aaeb69df242e4"
+        }
+      }
+    },
+    "invariant.paged_document_thread_safe": {
+      "verifier_symbols": {
+        "crates::typst-layout::src::document::tests::test_paged_document_is_send_and_sync": {
+          "file": "crates/typst-layout/src/document.rs",
+          "signature_hash": "6216ed3169ce095c8285c127a477ffa45592bcfc33da2bb13ada13098a985123",
+          "body_hash": "0d7741572bc24a64d07d603a2cfbedc24f41ebcbaa6a2b2e33d45c816cf127e5"
+        }
+      }
+    },
+    "invariant.parse_never_fails": {
+      "verifier_files": {
+        "tests/fuzz/src/bin/parse.rs": {
+          "content_hash": "a7f6debc04bc62021f8d258cbe4176cb6d4c7fc950c91dd8be6e8b9727820e44"
+        },
+        "tests/suite/syntax/panics.typ": {
+          "content_hash": "1e0ebc8d10f1092254e70f7151312ec21b0d8882ffa3af93ba1597bc82274425"
+        }
+      }
+    },
+    "invariant.parser_depth_bounded": {
+      "verifier_files": {
+        "tests/suite/syntax/depth.typ": {
+          "content_hash": "3972163528c0bfca902b52c1698ca10f6c0abb231bc9ac886d23b962aebe9772"
+        }
+      }
+    },
+    "invariant.pdf_standards_enforced": {
+      "verifier_files": {
+        "tests/suite/pdf/validation.typ": {
+          "content_hash": "6fad1b7dc5dd66d2926a1408551c8a6c067d34d3fc1267ff0efe3e7da3a329ea"
+        }
+      },
+      "verifier_symbols": {
+        "crates::typst-cli::tests::smoke::test_compile_pdf_untagged_and_accessible_standard": {
+          "file": "crates/typst-cli/tests/smoke.rs",
+          "signature_hash": "384072d065699e72b5088a644295f79c7805b0cf4d02bada2dd8d1c3a23c5a0a",
+          "body_hash": "c3b5a3909ded115cf41f498f6de0d889d3e92902cc5cf2cb20a1d4a5570c6c9d"
+        }
+      }
+    },
+    "invariant.pico_exceptions_sorted_and_disjoint": {
+      "verifier_symbols": {
+        "crates::typst-utils::src::pico::tests::test_exceptions_not_bitcode_encodable": {
+          "file": "crates/typst-utils/src/pico.rs",
+          "signature_hash": "51e667d09e633cd497a7794c61c6eb2ee9d2c4a6e1c802d3851866258bb60beb",
+          "body_hash": "c577386ccececfbdb0ee44aafcbfa36f15534eb9c9f1e8276275517f09dc1b0f"
+        },
+        "crates::typst-utils::src::pico::tests::test_exceptions_sorted": {
+          "file": "crates/typst-utils/src/pico.rs",
+          "signature_hash": "302c01ea28ec0a6bf9e5adeac6c6a15baec5a02aa7949420b4b72ddf7860778b",
+          "body_hash": "9632bb34e5032db962aeb2997e3628a5a38968c5461b2f5c4f432c82684d0161"
+        }
+      }
+    },
+    "invariant.plugin_sandboxed": {
+      "verifier_files": {
+        "tests/suite/foundations/plugin.typ": {
+          "content_hash": "931d3077f8b71785b36d14632fbad0810331f9095b62b4ed17d8fb0f882c0c8c"
+        }
+      }
+    },
+    "invariant.reparse_equals_full_parse": {
+      "verifier_symbols": {
+        "crates::typst-syntax::src::reparser::tests::test_reparse_markup": {
+          "file": "crates/typst-syntax/src/reparser.rs",
+          "signature_hash": "5c5bcd624f625a94e08deb207bcf166a98224071b9c82dc968bbd58a0315fbe9",
+          "body_hash": "3b82096bf7f55d718e0e9a63aea8cca822e13efbc11ab110f4b4f9a501a60399"
+        },
+        "crates::typst-syntax::src::reparser::tests::test_reparse_nested_code": {
+          "file": "crates/typst-syntax/src/reparser.rs",
+          "signature_hash": "27cfe34bc5dcec524029ca3fbf210d700f243fda0349fc0a321d3fb4be6ec763",
+          "body_hash": "ead280fcfb8d8ecf63703a224b60860aeae6a8538f6b6ec30a9fbfd9be517e55"
+        },
+        "crates::typst-syntax::src::reparser::tests::test_reparse_unclosed_embedded": {
+          "file": "crates/typst-syntax/src/reparser.rs",
+          "signature_hash": "a3e42f83ef1838e7e5d8011fe419942bc98c7db385b4c18ee04ae94adff38da2",
+          "body_hash": "2d662e22f38b46ba83474fc4776b251c44df58259fd56c3c965abf4f765253f9"
+        }
+      }
+    },
+    "invariant.route_nesting_bounded": {
+      "verifier_files": {
+        "tests/suite/scripting/recursion.typ": {
+          "content_hash": "03ac57e56c90fbdac7ae8226474237d2b0084cce7c353b386a9934c1fe7663ba"
+        }
+      }
+    },
+    "invariant.span_numbers_ordered": {
+      "verifier_symbols": {
+        "crates::typst-syntax::src::node::tests::test_numberize_basic": {
+          "file": "crates/typst-syntax/src/node.rs",
+          "signature_hash": "7be346038aeb9e55eb408938b72f3751526a9f510159a02d6e44105dcc48a67b",
+          "body_hash": "057119c99c92ea2dc5e9eaa1c587df1cac7ec87a6d0298cd1340f63741e25f23"
+        },
+        "crates::typst-syntax::src::node::tests::test_numberize_insertion": {
+          "file": "crates/typst-syntax/src/node.rs",
+          "signature_hash": "5810aa50b5b0c3355b7a30826deafa2f4099c27417a6a8ab0c0271617b1ced4d",
+          "body_hash": "041bdf8e1e7621efa41dde0a51a4c001c845be57e0b68559eed26d8f255fbae4"
+        },
+        "crates::typst-syntax::src::node::tests::test_numberize_replace": {
+          "file": "crates/typst-syntax/src/node.rs",
+          "signature_hash": "16f1ab7598649e5e37fb39526fba92bd31da65e69a63cdbdccd869fc6351ae87",
+          "body_hash": "fa917e6ef3d635a9c616c26aab341b05208d91cd27131f6d5cd58cee8c3ec989"
+        }
+      }
+    },
+    "invariant.tagged_pdf_excludes_page_ranges": {
+      "verifier_symbols": {
+        "crates::typst-cli::tests::smoke::test_compile_pages_warning_untagged": {
+          "file": "crates/typst-cli/tests/smoke.rs",
+          "signature_hash": "e05d7b835ddb85b235201d18ec268a0e6387528801fc26ed31310039b445f7ca",
+          "body_hash": "ebbdff9d9d172e40da10f39395f399e924035a9db5523439dbd8dc956d921e44"
+        },
+        "crates::typst-cli::tests::smoke::test_compile_pdf_tagged_and_pages": {
+          "file": "crates/typst-cli/tests/smoke.rs",
+          "signature_hash": "d745232a95645b84139b13bf840134bf996202471a7f53695834a0f131ce39fa",
+          "body_hash": "fe88d061368dc5a4f464c1022e0b2289b51b862af565f6920ddb5d059fde2ddd"
+        }
+      }
+    },
+    "invariant.template_scaffold_confined": {
+      "verifier_symbols": {
+        "crates::typst-cli::tests::smoke::test_template_path_absolute": {
+          "file": "crates/typst-cli/tests/smoke.rs",
+          "signature_hash": "9cf5f21d4c224d3b6e195a6d14df659fdc3d4dc55eeb77ed6b425cf5c2955f36",
+          "body_hash": "f1aaf26f1dfb65ada7c6bf65a2ae40c4f0dc0516b997721a99109b508e6190a8"
+        },
+        "crates::typst-cli::tests::smoke::test_template_path_escapes": {
+          "file": "crates/typst-cli/tests/smoke.rs",
+          "signature_hash": "b1efd1a314dbd9100f77f974472405fe8e6e5cdee002d74c8c9be7e173dd6589",
+          "body_hash": "606dcb35ad2fc6421a8e06f8dc67fd3ee09e788bf481a9c53d54e9bc11e18c4a"
+        }
+      }
+    },
+    "invariant.value_size_bounded": {
+      "verifier_symbols": {
+        "crates::typst-library::src::foundations::value::tests::test_value_size": {
+          "file": "crates/typst-library/src/foundations/value.rs",
+          "signature_hash": "5cc4dbc2f36bafa6220c3f3d3430e38da49e92920cc03bd19594aece3345585d",
+          "body_hash": "5a67098bac2f3c7b925ebc4cfd7c04d219e184f6af5a48eb77955fd9ddf8ff88"
+        }
+      }
+    },
+    "measure.introspection_iterations": {
+      "verifier_files": {
+        "tests/suite/introspection/convergence.typ": {
+          "content_hash": "6a76d638f5c8c00a6850af5d826f5cf3e6e3067609cf35b8bf3aaeb69df242e4"
+        }
+      }
+    },
+    "measure.value_size": {
+      "verifier_symbols": {
+        "crates::typst-library::src::foundations::value::tests::test_value_size": {
+          "file": "crates/typst-library/src/foundations/value.rs",
+          "signature_hash": "5cc4dbc2f36bafa6220c3f3d3430e38da49e92920cc03bd19594aece3345585d",
+          "body_hash": "5a67098bac2f3c7b925ebc4cfd7c04d219e184f6af5a48eb77955fd9ddf8ff88"
+        }
+      }
+    },
+    "component.bundle": {
+      "signatures": {
+        "crates::typst-bundle::src::lib::Bundle": {
+          "file": "crates/typst-bundle/src/lib.rs",
+          "signature_hash": "4de8b2d2870829c7bfb7e4319f298657481995e1785a1b3b1252e5fcde215567"
+        }
+      }
+    },
+    "component.cli": {
+      "signatures": {
+        "crates::typst-cli::src::main::main": {
+          "file": "crates/typst-cli/src/main.rs",
+          "signature_hash": "ddb3edbe02b1b49888e7733ae911eb2800fc52f77a8c0e686b5087d475b243df"
+        },
+        "crates::typst-cli::src::world::SystemWorld": {
+          "file": "crates/typst-cli/src/world.rs",
+          "signature_hash": "e279a49d6498e900ea80c0a570d5fb4ac5fc53e9f9f9b19d359ad72be3e2a965"
+        }
+      }
+    },
+    "component.engine": {
+      "signatures": {
+        "crates::typst-library::src::engine::Engine": {
+          "file": "crates/typst-library/src/engine.rs",
+          "signature_hash": "abe2178f88d121b4e7f194bc442ad388b2301b848833c3061e34e06a09e4a604"
+        }
+      }
+    },
+    "component.eval": {
+      "signatures": {
+        "crates::typst-eval::src::call::CapturesVisitor": {
+          "file": "crates/typst-eval/src/call.rs",
+          "signature_hash": "b044cb3e339605370fcb85b5879f2aa083ca42e13e8d0ed3febc77f8f49f9bd9"
+        },
+        "crates::typst-eval::src::lib::Eval": {
+          "file": "crates/typst-eval/src/lib.rs",
+          "signature_hash": "dee3a8c671a98f706e26fcfaf5e9ebc4f684491cb133226f2ca29c418fdf92b3"
+        }
+      }
+    },
+    "component.foundations": {
+      "signatures": {
+        "crates::typst-library::src::foundations::content::Content": {
+          "file": "crates/typst-library/src/foundations/content/mod.rs",
+          "signature_hash": "d90d071430e2d9df9d381a1611743fc93378af66325dbaf8a7174c8c77d55c3c"
+        },
+        "crates::typst-library::src::foundations::styles::StyleChain": {
+          "file": "crates/typst-library/src/foundations/styles.rs",
+          "signature_hash": "5ee314b7d221b1e18fc53f8a529822a36232befacee80b1a638cb302a79ed919"
+        },
+        "crates::typst-library::src::foundations::value::Value": {
+          "file": "crates/typst-library/src/foundations/value.rs",
+          "signature_hash": "7e417ae33e68a78090bfcba82fb4ebb01f90589f9edc0e3d65c9c9bb56762764"
+        }
+      }
+    },
+    "component.html": {
+      "signatures": {
+        "crates::typst-html::src::document::html_document": {
+          "file": "crates/typst-html/src/document.rs",
+          "signature_hash": "66d8be14e5ae699bb734cf53037f6c18627f99d2ef11e0d844aa86de5486b0a7"
+        }
+      }
+    },
+    "component.ide": {
+      "signatures": {
+        "crates::typst-ide::src::complete::Completion": {
+          "file": "crates/typst-ide/src/complete.rs",
+          "signature_hash": "41ac2425b6934f65575291179f447ee24b6ca5ca021ff7644a1a93d2f58e2fb8"
+        },
+        "crates::typst-ide::src::definition::Definition": {
+          "file": "crates/typst-ide/src/definition.rs",
+          "signature_hash": "229cf065c1ecfd3edabbdfedadd4e82d793045abb344848d861ed9b949141f19"
+        },
+        "crates::typst-ide::src::jump::Jump": {
+          "file": "crates/typst-ide/src/jump.rs",
+          "signature_hash": "96a21d33533d05d90b3e51c4b4cc066bcfb683c359e519a3bdfec809154a3c68"
+        },
+        "crates::typst-ide::src::lib::IdeWorld": {
+          "file": "crates/typst-ide/src/lib.rs",
+          "signature_hash": "cd2eb9ecb716088657908bc958a4728e3627ab60849fe96937393571c06d8285"
+        },
+        "crates::typst-ide::src::tooltip::Tooltip": {
+          "file": "crates/typst-ide/src/tooltip.rs",
+          "signature_hash": "21644e52ca9c38616cabb890d1c2e0b9889c64c347d6105770b7b642e468f3e1"
+        }
+      }
+    },
+    "component.introspection": {
+      "signatures": {
+        "crates::typst-library::src::introspection::convergence::MAX_ITERS": {
+          "file": "crates/typst-library/src/introspection/convergence.rs",
+          "signature_hash": "16044ef6a9d857a6d8466d658698670e4704b61dc141dfae9bfb1c45f6c664e1"
+        },
+        "crates::typst-library::src::introspection::introspector::Introspector": {
+          "file": "crates/typst-library/src/introspection/introspector.rs",
+          "signature_hash": "59f966d5036d609ef065cd259e12e5d5d1531153c6ee5e59d57301751611ad00"
+        }
+      }
+    },
+    "component.kit": {
+      "signatures": {
+        "crates::typst-kit::src::files::FileStore": {
+          "file": "crates/typst-kit/src/files.rs",
+          "signature_hash": "49c3115b39648badff0308ef46315f990597425f1f61d7a9c334bea401eefc7b"
+        },
+        "crates::typst-kit::src::files::FsRoot": {
+          "file": "crates/typst-kit/src/files.rs",
+          "signature_hash": "eebedfd205e159306d2a7227c28e185c46ea9a7fbb77b2b0b5d22c49a3ccc2d3"
+        },
+        "crates::typst-kit::src::fonts::FontStore": {
+          "file": "crates/typst-kit/src/fonts.rs",
+          "signature_hash": "fda6b598683e8c3d084e64d95a48cfbb6b892eb3a6c2162d5b8429d9c924782b"
+        },
+        "crates::typst-kit::src::packages::SystemPackages": {
+          "file": "crates/typst-kit/src/packages.rs",
+          "signature_hash": "627e03483500774e9b02f0ae5d164adbe2604967bd08a53e174c5c9a363f3fff"
+        },
+        "crates::typst-kit::src::server::HttpServer": {
+          "file": "crates/typst-kit/src/server.rs",
+          "signature_hash": "b60631af54087791d8f76ef83880c7cb37fdcd89643cc8bc3382787f03b5fa79"
+        },
+        "crates::typst-kit::src::watcher::Watcher": {
+          "file": "crates/typst-kit/src/watcher.rs",
+          "signature_hash": "3f150b8ecb35eabe92c465514ad13c753f45bc2a03abf03028e7bd4a3c1b6472"
+        }
+      }
+    },
+    "component.layout": {
+      "signatures": {
+        "crates::typst-layout::src::document::PagedDocument": {
+          "file": "crates/typst-layout/src/document.rs",
+          "signature_hash": "9f431eb646c1055edb71e3576c35e5e43cd2a10d27e4d291aa3f7d879ff2292e"
+        },
+        "crates::typst-layout::src::rules::register": {
+          "file": "crates/typst-layout/src/rules.rs",
+          "signature_hash": "aedbe40fa287f52a892623444a27fc11e4920d61a2fea5f3b29888d20149b296"
+        }
+      }
+    },
+    "component.layout_flow": {
+      "signatures": {
+        "crates::typst-layout::src::flow::layout_frame": {
+          "file": "crates/typst-layout/src/flow/mod.rs",
+          "signature_hash": "e2336eb4bf0cb0e165f834f689ec41591d3d980a644ddc67939c10f2829c64a4"
+        }
+      }
+    },
+    "component.layout_grid": {
+      "signatures": {
+        "crates::typst-layout::src::grid::layout_grid": {
+          "file": "crates/typst-layout/src/grid/mod.rs",
+          "signature_hash": "0ccf791735d2a6f05731870f07ccd5b1beaf4e742b4d0235e13691020b644d6a"
+        }
+      }
+    },
+    "component.layout_inline": {
+      "signatures": {
+        "crates::typst-layout::src::inline::layout_par": {
+          "file": "crates/typst-layout/src/inline/mod.rs",
+          "signature_hash": "4b60dd9783612b788d6cb7dd26b8c9f3f1e8876f07e1aec51784d5f07d8058bc"
+        }
+      }
+    },
+    "component.layout_math": {
+      "signatures": {
+        "crates::typst-layout::src::math::layout_equation_block": {
+          "file": "crates/typst-layout/src/math/mod.rs",
+          "signature_hash": "54576bf7424fd1244f96c3a0d909a7f171e3167201a8aa0be9b161a012b4ea42"
+        },
+        "crates::typst-layout::src::math::layout_equation_inline": {
+          "file": "crates/typst-layout/src/math/mod.rs",
+          "signature_hash": "2b15b1bd19f843a5ffe3d3e896d9341303590e623a1680117f1da42e057fb3f3"
+        }
+      }
+    },
+    "component.layout_model": {
+      "signatures": {
+        "crates::typst-library::src::layout::frame::Frame": {
+          "file": "crates/typst-library/src/layout/frame.rs",
+          "signature_hash": "5bf305b91bca532f9b35a3e6ce30b5073ccbf340eb757ca58d7470a223981d52"
+        }
+      }
+    },
+    "component.layout_pages": {
+      "signatures": {
+        "crates::typst-layout::src::pages::layout_document": {
+          "file": "crates/typst-layout/src/pages/mod.rs",
+          "signature_hash": "92c3ae7c401b7e423a5b3257a767f899f4df86aee134c1ba88173b9ed37395eb"
+        }
+      }
+    },
+    "component.library": {
+      "signatures": {
+        "crates::typst-library::src::lib::Feature": {
+          "file": "crates/typst-library/src/lib.rs",
+          "signature_hash": "387a636b6fb7d8c4db52a9ee25f9b659dacf75a45990034084688a60a358e84e"
+        },
+        "crates::typst-library::src::lib::Library": {
+          "file": "crates/typst-library/src/lib.rs",
+          "signature_hash": "5b992f2ce99c805abcdc9afe103ca83287d8e57c61ebc0f5e71c45ae84e93f37"
+        },
+        "crates::typst-library::src::lib::LibraryBuilder::build": {
+          "file": "crates/typst-library/src/lib.rs",
+          "signature_hash": "39911890acdb983c5df1f3d7119941da4affced33673e742f07f9a7ff2a0d853"
+        },
+        "crates::typst-library::src::lib::World": {
+          "file": "crates/typst-library/src/lib.rs",
+          "signature_hash": "f26439115bf4ff10c90ad7b7c769638fadfd968353a613f9a61ef96aa43b8957"
+        }
+      }
+    },
+    "component.loading": {
+      "signatures": {
+        "crates::typst-library::src::loading::DataSource": {
+          "file": "crates/typst-library/src/loading/mod.rs",
+          "signature_hash": "87478e8e9f9ec094afa74d2138316716249bd7a35397c908d2e12e8fba24150d"
+        }
+      }
+    },
+    "component.macros": {
+      "signatures": {
+        "crates::typst-macros::src::lib::cast": {
+          "file": "crates/typst-macros/src/lib.rs",
+          "signature_hash": "9d332b264a716e2daea193972b34419b2f59483ff651cfc0f29a8bf5fd0d6bd0"
+        },
+        "crates::typst-macros::src::lib::elem": {
+          "file": "crates/typst-macros/src/lib.rs",
+          "signature_hash": "eaf265bb9d68e1e8da2efd1ea2ffb8e988244029cd744a6fb9e09a0eb7902fd1"
+        },
+        "crates::typst-macros::src::lib::func": {
+          "file": "crates/typst-macros/src/lib.rs",
+          "signature_hash": "c264387dffdaacb708ee01b9e76390998b70511b7d102d7c9832cfa32272d2ea"
+        },
+        "crates::typst-macros::src::lib::time": {
+          "file": "crates/typst-macros/src/lib.rs",
+          "signature_hash": "a6d3f2ad084527a19f922b0053092b332d80da6c1b8eba4827dd3f934895b7ae"
+        },
+        "crates::typst-macros::src::lib::ty": {
+          "file": "crates/typst-macros/src/lib.rs",
+          "signature_hash": "d1c858c58710e1501df25efc801a6aa66fbb7e69387fdff96e23b237ddbafbf7"
+        }
+      }
+    },
+    "component.math_model": {
+      "signatures": {
+        "crates::typst-library::src::math::ir::resolve_equation": {
+          "file": "crates/typst-library/src/math/ir/mod.rs",
+          "signature_hash": "ce095ef49bded2938179e502b7d05a36a94a8e6288f913ff290e069a002cb03f"
+        }
+      }
+    },
+    "component.model": {
+      "signatures": {
+        "crates::typst-library::src::model::bibliography::Works::generate": {
+          "file": "crates/typst-library/src/model/bibliography.rs",
+          "signature_hash": "07f1639a0e9120a8cd0d7ed376282d42a12530b4c0215896f03ad8a497217e2f"
+        }
+      }
+    },
+    "component.pdf": {
+      "signatures": {
+        "crates::typst-pdf::src::lib::PdfOptions": {
+          "file": "crates/typst-pdf/src/lib.rs",
+          "signature_hash": "7b2b3415c3563ee087f2275ea7405166e2668dd386137862c8bf16e067f1e226"
+        }
+      }
+    },
+    "component.pdf_tags": {
+      "signatures": {
+        "crates::typst-pdf::src::tags::resolve::resolve": {
+          "file": "crates/typst-pdf/src/tags/resolve/mod.rs",
+          "signature_hash": "c7763f3ea6eb4ccdb138fa56f2f91145cd03df69622cd8b550f82be6d3724a90"
+        }
+      }
+    },
+    "component.render": {
+      "signatures": {
+        "crates::typst-render::src::lib::RenderOptions": {
+          "file": "crates/typst-render/src/lib.rs",
+          "signature_hash": "0536bba91c30586b8769b2d5ebbdc306f0ac7c1e618d51cd417c227df0e2394d"
+        }
+      }
+    },
+    "component.svg": {
+      "signatures": {
+        "crates::typst-svg::src::lib::SVGRenderer": {
+          "file": "crates/typst-svg/src/lib.rs",
+          "signature_hash": "ad616a00296bd41a48c21311ca8483300d3dd708c8a5e31f9ca46e719050c91e"
+        }
+      }
+    },
+    "component.syntax": {
+      "signatures": {
+        "crates::typst-syntax::src::node::SyntaxNode": {
+          "file": "crates/typst-syntax/src/node.rs",
+          "signature_hash": "b57036ce47c2e9a133c11fdd16ec967056554d874678d5e4ce1038f5aa5a46ae"
+        },
+        "crates::typst-syntax::src::source::Source": {
+          "file": "crates/typst-syntax/src/source.rs",
+          "signature_hash": "89aaa0cda6b6542ff1ad2c99ba128d44e3c4cf876b239c534b0db86f2679fc39"
+        },
+        "crates::typst-syntax::src::span::Span": {
+          "file": "crates/typst-syntax/src/span.rs",
+          "signature_hash": "e58fef93b248c0c96318373495f7d3867f563c4ec67c15bfbd13e47466faf340"
+        }
+      }
+    },
+    "component.test_helper": {
+      "signatures": {
+        "tools::test-helper::src::extension::activate": {
+          "file": "tools/test-helper/src/extension.ts",
+          "signature_hash": "aa306703401ae34dc861e580268e059645e5d06eb0c81f5aaaa3be0b9a0cb019"
+        },
+        "tools::test-helper::src::extension::deactivate": {
+          "file": "tools/test-helper/src/extension.ts",
+          "signature_hash": "3f81a829fbf1097b36087533e86190d2bd2f48f6acbc984d76fa23fb87b0e7ec"
+        }
+      }
+    },
+    "component.text": {
+      "signatures": {
+        "crates::typst-library::src::text::font::Font": {
+          "file": "crates/typst-library/src/text/font/mod.rs",
+          "signature_hash": "522e138363e6cd8d13599aa0822d597e1ea00fe95a012c2a87306a28d7a8ba25"
+        },
+        "crates::typst-library::src::text::font::book::FontBook": {
+          "file": "crates/typst-library/src/text/font/book.rs",
+          "signature_hash": "e9026f5a29709bde5fed95acfcc9ccc666664ffaf0961b42080de3e0fe324654"
+        }
+      }
+    },
+    "component.timing": {
+      "signatures": {
+        "crates::typst-timing::src::lib::TimingScope": {
+          "file": "crates/typst-timing/src/lib.rs",
+          "signature_hash": "5d25a4a300f1f3f1d37d34a00e23828da15cb8343c171cf6e025bca940d58e36"
+        },
+        "crates::typst-timing::src::lib::export_json": {
+          "file": "crates/typst-timing/src/lib.rs",
+          "signature_hash": "c402ef146a4d2881ab99a5c41c87de045728fba9a665f289d141cbf6423794d8"
+        }
+      }
+    },
+    "component.typst": {
+      "signatures": {
+        "crates::typst::src::lib::LibraryExt": {
+          "file": "crates/typst/src/lib.rs",
+          "signature_hash": "d9aa20789bb63f0f2b1a4845961003293efc7dec1f51180a7714b1d0493a36d7"
+        },
+        "crates::typst::src::lib::ROUTINES": {
+          "file": "crates/typst/src/lib.rs",
+          "signature_hash": "4d84c670abbb19ca2ebf538a7a47ecf2f5cfc2401dd2d2e61b0a7cbe07358c3f"
+        }
+      }
+    },
+    "component.utils": {
+      "signatures": {
+        "crates::typst-utils::src::hash::LazyHash": {
+          "file": "crates/typst-utils/src/hash.rs",
+          "signature_hash": "45b77cfc61a83c4c5edc8d31a043c73e1c47d2157ace17a2d33567e0aef3ad1a"
+        },
+        "crates::typst-utils::src::pico::PicoStr": {
+          "file": "crates/typst-utils/src/pico.rs",
+          "signature_hash": "98b847b883cb366ab077c81658de0976b1f65dd0abeffc58197efa1751651957"
+        },
+        "crates::typst-utils::src::protected::Protected": {
+          "file": "crates/typst-utils/src/protected.rs",
+          "signature_hash": "df1c3bd1fd0ee17f813218364f2a72537691cd9b3660ff65577407982ad2b42f"
+        }
+      }
+    },
+    "component.visualize": {
+      "signatures": {
+        "crates::typst-library::src::visualize::image::Image": {
+          "file": "crates/typst-library/src/visualize/image/mod.rs",
+          "signature_hash": "d74c8645f931bba916d5184cbe52aa31e586a2dd2f8bbdd7850846f75ae20a1b"
+        }
+      }
+    },
+    "state.cli::system_world": {
+      "signatures": {
+        "crates::typst-cli::src::world::SystemWorld::new": {
+          "file": "crates/typst-cli/src/world.rs",
+          "signature_hash": "a0c6c6ed550fbfb76c815f8a10bff359bf617f116a74cfdf185d241ecc2d691b"
+        },
+        "crates::typst-cli::src::world::SystemWorld::reset": {
+          "file": "crates/typst-cli/src/world.rs",
+          "signature_hash": "e6a2c89987f34ce9a8507a8d91200b0833b694352ca5022a6b007d5be5fd74b7"
+        }
+      }
+    },
+    "state.engine::route": {
+      "signatures": {
+        "crates::typst-library::src::engine::Route": {
+          "file": "crates/typst-library/src/engine.rs",
+          "signature_hash": "cf242089058ef86ebe0600531773c0174130605ddd8f4528e306eab8fb215a87"
+        },
+        "crates::typst-library::src::engine::Route::contains": {
+          "file": "crates/typst-library/src/engine.rs",
+          "signature_hash": "b225e6b52fbf751b083eb600b1b37f9c74ba3ef079dbde2305e2cd65d8402f18"
+        },
+        "crates::typst-library::src::engine::Route::within": {
+          "file": "crates/typst-library/src/engine.rs",
+          "signature_hash": "876e3a651abf646ee7694dac0fd942b59f3b2562dc46ad0cbc48a6b911fb3857"
+        }
+      }
+    },
+    "state.engine::sink": {
+      "signatures": {
+        "crates::typst-library::src::engine::Sink": {
+          "file": "crates/typst-library/src/engine.rs",
+          "signature_hash": "f42121960fb92497b72b24eb1393065ddbff24d70a447d9101e6eebd2add5b6a"
+        },
+        "crates::typst-library::src::engine::Sink::warn": {
+          "file": "crates/typst-library/src/engine.rs",
+          "signature_hash": "f92dc68f1884a8ea86f03c85cf96a723b0ce0ba826d33428da2c85a8de9e6466"
+        }
+      }
+    },
+    "state.foundations::plugin_instance_pool": {
+      "signatures": {
+        "crates::typst-library::src::foundations::plugin::Plugin": {
+          "file": "crates/typst-library/src/foundations/plugin.rs",
+          "signature_hash": "a626374637fd060e3f430a85a0c69d687072d7df90a0162d46c3360361ded440"
+        },
+        "crates::typst-library::src::foundations::plugin::Plugin::acquire": {
+          "file": "crates/typst-library/src/foundations/plugin.rs",
+          "signature_hash": "4c9461507c461fad70285eaf70807d38dc8b8e4a697f7a4783f1208e5d5300aa"
+        }
+      }
+    },
+    "state.kit::file_slot_cache": {
+      "signatures": {
+        "crates::typst-kit::src::files::FileSlot": {
+          "file": "crates/typst-kit/src/files.rs",
+          "signature_hash": "a0b390947ce9c1d52aaa071da609b25f9a83b55686068409ea1924a7d8c70870"
+        },
+        "crates::typst-kit::src::files::FileStore::reset": {
+          "file": "crates/typst-kit/src/files.rs",
+          "signature_hash": "e6a2c89987f34ce9a8507a8d91200b0833b694352ca5022a6b007d5be5fd74b7"
+        }
+      }
+    },
+    "state.kit::http_server_bucket": {
+      "signatures": {
+        "crates::typst-kit::src::server::Bucket": {
+          "file": "crates/typst-kit/src/server.rs",
+          "signature_hash": "cdccf73d4c292b343e75a0f4675349c1c7fb5a4d68958dbd96ea655611710a4e"
+        }
+      }
+    },
+    "state.kit::watcher_state": {
+      "signatures": {
+        "crates::typst-kit::src::watcher::Watcher": {
+          "file": "crates/typst-kit/src/watcher.rs",
+          "signature_hash": "3f150b8ecb35eabe92c465514ad13c753f45bc2a03abf03028e7bd4a3c1b6472"
+        }
+      }
+    },
+    "state.syntax::source_tree": {
+      "signatures": {
+        "crates::typst-syntax::src::source::SourceInner": {
+          "file": "crates/typst-syntax/src/source.rs",
+          "signature_hash": "4789c42e8dc3fb371a7db870379a39d6302e5c227e2db3ff243a1444c656fe26"
+        }
+      }
+    },
+    "state.timing::event_recorder": {
+      "signatures": {
+        "crates::typst-timing::src::lib::ENABLED": {
+          "file": "crates/typst-timing/src/lib.rs",
+          "signature_hash": "a1a885d17647f83969fa34e1cb28e9ee82b37ec7a2ddde9975b4b60dcb56b65d"
+        },
+        "crates::typst-timing::src::lib::EVENTS": {
+          "file": "crates/typst-timing/src/lib.rs",
+          "signature_hash": "8ad30d8e920449e45423eee6b7cc0bfedba25fba389563f705f45c65b9ca5d77"
+        }
+      }
+    },
+    "state.typst::introspection_loop": {
+      "signatures": {
+        "crates::typst::src::lib::compile_impl": {
+          "file": "crates/typst/src/lib.rs",
+          "signature_hash": "ce879affb3a1b91fd3a5c8564248662e8466494f1ec4dd4b591ef927d95c4093"
+        }
+      }
+    },
+    "state.utils::pico_interner": {
+      "signatures": {
+        "crates::typst-utils::src::pico::INTERNER": {
+          "file": "crates/typst-utils/src/pico.rs",
+          "signature_hash": "8edd77ecbd2935bb135433061a1073c8900b572efe2430d91cd5c49d82610d38"
+        }
+      }
+    },
+    "operation.bundle::export_bundle": {
+      "signatures": {
+        "crates::typst-bundle::src::export::export": {
+          "file": "crates/typst-bundle/src/export.rs",
+          "signature_hash": "dbbf0908dec7526977822ba71dbabec36d237a89ca8166eaf250ebfcda2672f2"
+        }
+      },
+      "verifier_files": {
+        "tests/suite/model/asset.typ": {
+          "content_hash": "788fd829b644c8d4b33ea137ffc4dabf90fc927f099cb9d73c939aa88ea5bdc8"
+        }
+      }
+    },
+    "operation.cli::compile_command": {
+      "signatures": {
+        "crates::typst-cli::src::compile::CompileConfig::new": {
+          "file": "crates/typst-cli/src/compile.rs",
+          "signature_hash": "7cff3b3d1a5adeed7bc6510153eb3b6f58f44ab40a6dfe11dca55032700eef63"
+        },
+        "crates::typst-cli::src::compile::compile": {
+          "file": "crates/typst-cli/src/compile.rs",
+          "signature_hash": "a3164f3a364882fc6eadccc163ca9dd941a31e6a2084c84fcd3c0042b25c1b26"
+        },
+        "crates::typst-cli::src::compile::compile_once": {
+          "file": "crates/typst-cli/src/compile.rs",
+          "signature_hash": "6d68618ae2f53ab58a799ae29f9d438ecaafb34097df827c19b97050f7d0d600"
+        }
+      },
+      "verifier_symbols": {
+        "crates::typst-cli::tests::smoke::test_compile_pdf": {
+          "file": "crates/typst-cli/tests/smoke.rs",
+          "signature_hash": "e2671c8045ab1dddc80d76d33e729f50efdf6af129966ded1f0108e88737a043",
+          "body_hash": "e7dff900fa223be57e09745b9accb9803c8c9e1da4e8601bdb1b6d6e5d1645c1"
+        },
+        "crates::typst-cli::tests::smoke::test_compile_pdf_version": {
+          "file": "crates/typst-cli/tests/smoke.rs",
+          "signature_hash": "aa801b32b07333c8e67f336ab30b835b4489334f7f876e45949bd6363cc6883e",
+          "body_hash": "803212c767ee4d5ed1be47fd186aa29f3d8911a9e7ed75601ecd5f71636d2262"
+        },
+        "crates::typst-cli::tests::smoke::test_compile_png_default_ppi": {
+          "file": "crates/typst-cli/tests/smoke.rs",
+          "signature_hash": "f3a76ce4b1cdcab2e3ef1f610326f5587ee98d28b53c63d15ba935b2d44fef6c",
+          "body_hash": "9f89b598fb5271ec74c2845af8155f723abdadc2c85a06fe923b6d2cbcc23ae9"
+        },
+        "crates::typst-cli::tests::smoke::test_deps": {
+          "file": "crates/typst-cli/tests/smoke.rs",
+          "signature_hash": "950a712648d1d860549352c8f06fef9689e8b67d54ec29ec843fc683162a8653",
+          "body_hash": "256f62531f7a012cfcefbbad8d4881f3dc7935f50ad4cf0e9afed8093572f3ca"
+        }
+      }
+    },
+    "operation.cli::eval_command": {
+      "signatures": {
+        "crates::typst-cli::src::eval::eval": {
+          "file": "crates/typst-cli/src/eval.rs",
+          "signature_hash": "67ce67f9bcb709f223117c59bc8d9774a9fcab8afa0f904156a2249f6f767f0f"
+        },
+        "crates::typst-cli::src::eval::evaluate_expression": {
+          "file": "crates/typst-cli/src/eval.rs",
+          "signature_hash": "c06d4900e48770e3797556a6c3106597c510760aa2a339e79602a26f52c4141b"
+        }
+      },
+      "verifier_symbols": {
+        "crates::typst-cli::tests::smoke::test_eval": {
+          "file": "crates/typst-cli/tests/smoke.rs",
+          "signature_hash": "26c855be821f8c91595928fc2a483e22503802fd5c9411ed71fb0c45a062f8d2",
+          "body_hash": "b0c276e6be800c9abb1fedf9832adeb26ed1c33d0c46ac09b0315ebc6ef64254"
+        },
+        "crates::typst-cli::tests::smoke::test_eval_format": {
+          "file": "crates/typst-cli/tests/smoke.rs",
+          "signature_hash": "bbea12e9d6e77394b251bc8dc6eda5d54e472bcd80d7ebf5cf1b39402df3fc1b",
+          "body_hash": "cad7b9ae29eedd0286551fbc950ec4ed5b8c38dbf4aeab13e2ae06e13196d664"
+        },
+        "crates::typst-cli::tests::smoke::test_eval_infer_format": {
+          "file": "crates/typst-cli/tests/smoke.rs",
+          "signature_hash": "054582fa0785cd3c327f7faaf605003785331cbac883928b127f46689cf73a6e",
+          "body_hash": "04fa16726ca59a8bf6bf1f490e647cb29ab1cb46afb97928d170e17ed1ab750f"
+        },
+        "crates::typst-cli::tests::smoke::test_eval_output": {
+          "file": "crates/typst-cli/tests/smoke.rs",
+          "signature_hash": "102bcb6097b76f18c56e9234c6456f10686df0b80a57ed723b57a0cd46cccfd6",
+          "body_hash": "b71d32a7ddf00560d95742eb8f367f4ac2ebe3a55d790930f97f57f795296bc8"
+        }
+      }
+    },
+    "operation.cli::init_command": {
+      "signatures": {
+        "crates::typst-cli::src::init::init": {
+          "file": "crates/typst-cli/src/init.rs",
+          "signature_hash": "3211acfd2f4932b408f63324f98f28149ee3ba935704484635fed5b5b7260c3a"
+        },
+        "crates::typst-cli::src::init::scaffold_project": {
+          "file": "crates/typst-cli/src/init.rs",
+          "signature_hash": "c8242fc858d528d6727df2ae62547538d64116739778d40bc731c0a596308462"
+        }
+      },
+      "verifier_symbols": {
+        "crates::typst-cli::tests::smoke::test_template_path_absolute": {
+          "file": "crates/typst-cli/tests/smoke.rs",
+          "signature_hash": "9cf5f21d4c224d3b6e195a6d14df659fdc3d4dc55eeb77ed6b425cf5c2955f36",
+          "body_hash": "f1aaf26f1dfb65ada7c6bf65a2ae40c4f0dc0516b997721a99109b508e6190a8"
+        },
+        "crates::typst-cli::tests::smoke::test_template_path_escapes": {
+          "file": "crates/typst-cli/tests/smoke.rs",
+          "signature_hash": "b1efd1a314dbd9100f77f974472405fe8e6e5cdee002d74c8c9be7e173dd6589",
+          "body_hash": "606dcb35ad2fc6421a8e06f8dc67fd3ee09e788bf481a9c53d54e9bc11e18c4a"
+        }
+      }
+    },
+    "operation.cli::query_command": {
+      "signatures": {
+        "crates::typst-cli::src::query::query": {
+          "file": "crates/typst-cli/src/query.rs",
+          "signature_hash": "34a6b6ed91a0eda38dc4aba36f96311c281096f9dd5175a5053376010a367b8f"
+        },
+        "crates::typst-cli::src::query::retrieve": {
+          "file": "crates/typst-cli/src/query.rs",
+          "signature_hash": "0ab0d1a4337c385d9b878a7d1f842deeba48a3cc3abc192f3e48cf6a91459f43"
+        }
+      }
+    },
+    "operation.cli::watch_command": {
+      "signatures": {
+        "crates::typst-cli::src::watch::watch": {
+          "file": "crates/typst-cli/src/watch.rs",
+          "signature_hash": "35a405f2b2a4df8f674070706466c5551866df2a4530d235373dec25d8b89429"
+        }
+      }
+    },
+    "operation.engine::check_nesting": {
+      "signatures": {
+        "crates::typst-library::src::engine::Route::check_call_depth": {
+          "file": "crates/typst-library/src/engine.rs",
+          "signature_hash": "326d6903ec0f27693ef1a2c4e126ca5a53fce06ce15f298cecc589ac507f46b4"
+        },
+        "crates::typst-library::src::engine::Route::check_html_depth": {
+          "file": "crates/typst-library/src/engine.rs",
+          "signature_hash": "e762ac9c07d8913ec21afc991db54f52509c8ec72124f999be65fedcecdf2596"
+        },
+        "crates::typst-library::src::engine::Route::check_layout_depth": {
+          "file": "crates/typst-library/src/engine.rs",
+          "signature_hash": "5afa7dec282e44547bf53e3967623533e64d2736482f40ef5b2da7e032396c2c"
+        },
+        "crates::typst-library::src::engine::Route::check_show_depth": {
+          "file": "crates/typst-library/src/engine.rs",
+          "signature_hash": "3a8eb5e43c523438ab29dfde64e50cd7c98cd5c20e701831e483d76d7ee55f8f"
+        }
+      }
+    },
+    "operation.engine::delay_error": {
+      "signatures": {
+        "crates::typst-library::src::engine::Engine::delay": {
+          "file": "crates/typst-library/src/engine.rs",
+          "signature_hash": "f1aae0761685e0aaed4c5608df7c109559f932a1e427629aea33b66a36aa3995"
+        }
+      }
+    },
+    "operation.engine::parallelize": {
+      "signatures": {
+        "crates::typst-library::src::engine::Engine::parallelize": {
+          "file": "crates/typst-library/src/engine.rs",
+          "signature_hash": "2fccb52f94fc2e760eafb934398f2e83c3d58b2a3706b99c2cda596521a946da"
+        }
+      }
+    },
+    "operation.eval::eval_closure": {
+      "signatures": {
+        "crates::typst-eval::src::call::eval_closure": {
+          "file": "crates/typst-eval/src/call.rs",
+          "signature_hash": "a2944a90767b0b4cbbe9065a51d8d4beb1577093ebfb68bbd870815234b39b33"
+        }
+      },
+      "verifier_files": {
+        "tests/suite/scripting/closure.typ": {
+          "content_hash": "6a9513ed75b7016f70e5817123008f10ee8d64cd0218c264e3a525c3c86ae3b2"
+        }
+      },
+      "verifier_symbols": {
+        "crates::typst-eval::src::call::tests::test_captures": {
+          "file": "crates/typst-eval/src/call.rs",
+          "signature_hash": "ffcba9417d4704a6f7d483715a18ca2a34f23812c32d5ccfe2341dfa1fc5fdab",
+          "body_hash": "035cc74863a27d8abe7371776b20e786dd30bdee9b5bf139cc09f216e9ea15c7"
+        }
+      }
+    },
+    "operation.eval::eval_source": {
+      "signatures": {
+        "crates::typst-eval::src::lib::eval": {
+          "file": "crates/typst-eval/src/lib.rs",
+          "signature_hash": "f49b7a1e5ba24c581061925dac2a954eb44b9cfee7ce19c750753a702eef5f8f"
+        }
+      },
+      "verifier_files": {
+        "tests/suite/scripting/module.typ": {
+          "content_hash": "8a6efcd279dcfab8b5649c6df80b6e038e664fb20b9173cc622b1b30b631ad88"
+        }
+      }
+    },
+    "operation.eval::eval_string": {
+      "signatures": {
+        "crates::typst-eval::src::lib::eval_string": {
+          "file": "crates/typst-eval/src/lib.rs",
+          "signature_hash": "fbda999b5e4a31b62d3986578122f153e4588a4ae0483b5d172df33f361429f6"
+        }
+      },
+      "verifier_files": {
+        "tests/suite/foundations/eval.typ": {
+          "content_hash": "954aa74cd9917de7beaaeeb024fef13a4f6d2bc8c93d71dfe74f35d5155a9a7e"
+        }
+      }
+    },
+    "operation.eval::import_module": {
+      "signatures": {
+        "crates::typst-eval::src::import::import": {
+          "file": "crates/typst-eval/src/import.rs",
+          "signature_hash": "d0ff13f41c489d0e76a659fb356c43f2674f4cb52c58640ffc215ea72451b8ed"
+        },
+        "crates::typst-eval::src::import::import_file": {
+          "file": "crates/typst-eval/src/import.rs",
+          "signature_hash": "334e977251914b7c64d556aa85b6ef65f4da2bd749a9bd91ca8955f09bb603bc"
+        },
+        "crates::typst-eval::src::import::import_package": {
+          "file": "crates/typst-eval/src/import.rs",
+          "signature_hash": "cd1b4cde22e1b93ab36fee0ef25938b3e92cebc15de31ca7e5ea4a6ffd9f5742"
+        }
+      }
+    },
+    "operation.foundations::call_func": {
+      "signatures": {
+        "crates::typst-library::src::foundations::func::Func::call": {
+          "file": "crates/typst-library/src/foundations/func.rs",
+          "signature_hash": "11e6a91c3ea3200b2bf3d74f922a084fb9a575c890af18af12948de30c05dc9c"
+        }
+      },
+      "verifier_files": {
+        "tests/suite/scripting/call.typ": {
+          "content_hash": "06ef8ffbb52637e35c4d2f98a5462e55845baa91bcc175446f2c279f9a3efc6e"
+        }
+      }
+    },
+    "operation.foundations::call_plugin": {
+      "signatures": {
+        "crates::typst-library::src::foundations::plugin::Plugin::call": {
+          "file": "crates/typst-library/src/foundations/plugin.rs",
+          "signature_hash": "48ec159ca3bf5e53bff6b5de492fb689929bce77469174fed802bfbf495ec5cc"
+        },
+        "crates::typst-library::src::foundations::plugin::Plugin::new": {
+          "file": "crates/typst-library/src/foundations/plugin.rs",
+          "signature_hash": "a07a740bbbe8c83b60c0ce701215319668e36aa959442437b07823e08aa2b990"
+        },
+        "crates::typst-library::src::foundations::plugin::PluginFunc::call": {
+          "file": "crates/typst-library/src/foundations/plugin.rs",
+          "signature_hash": "d607c3e853375564deae45343d9735d0b47048dced72c3e5dd3d16e88ede868c"
+        }
+      },
+      "verifier_files": {
+        "tests/suite/foundations/plugin.typ": {
+          "content_hash": "931d3077f8b71785b36d14632fbad0810331f9095b62b4ed17d8fb0f882c0c8c"
+        }
+      }
+    },
+    "operation.foundations::transition_plugin": {
+      "signatures": {
+        "crates::typst-library::src::foundations::plugin::Plugin::transition": {
+          "file": "crates/typst-library/src/foundations/plugin.rs",
+          "signature_hash": "b68e83d3f59be7208a9e3f53d44d2e42f2bd163b2279d2691283ff4f4beff921"
+        },
+        "crates::typst-library::src::foundations::plugin::PluginFunc::transition": {
+          "file": "crates/typst-library/src/foundations/plugin.rs",
+          "signature_hash": "0d346fb0eff909554cb2206350d77cd122a4dd6c799a5cb9c2e52b7db532fb15"
+        }
+      },
+      "verifier_files": {
+        "tests/suite/foundations/plugin.typ": {
+          "content_hash": "931d3077f8b71785b36d14632fbad0810331f9095b62b4ed17d8fb0f882c0c8c"
+        }
+      }
+    },
+    "operation.html::encode_html": {
+      "signatures": {
+        "crates::typst-html::src::encode::html": {
+          "file": "crates/typst-html/src/encode.rs",
+          "signature_hash": "8040e4b24a6aaef10fd7a417637f6a36d52f8b415a8af2f45c4e46a46f2947e0"
+        }
+      },
+      "verifier_files": {
+        "tests/suite/html/syntax.typ": {
+          "content_hash": "bf837168480d9cd539889f2f518f0abaad266ef98c3c0bbc3a2bfa559582bb40"
+        }
+      }
+    },
+    "operation.html::html_document": {
+      "signatures": {
+        "crates::typst-html::src::document::html_document": {
+          "file": "crates/typst-html/src/document.rs",
+          "signature_hash": "66d8be14e5ae699bb734cf53037f6c18627f99d2ef11e0d844aa86de5486b0a7"
+        }
+      },
+      "verifier_files": {
+        "tests/suite/html/elem.typ": {
+          "content_hash": "1f9d0db2b88b0b2317cb2837ddaeeb14e345ff68ce04aae96342f052d49b5fa7"
+        }
+      }
+    },
+    "operation.html::html_mathml_body": {
+      "signatures": {
+        "crates::typst-html::src::rules::html_mathml_body": {
+          "file": "crates/typst-html/src/rules.rs",
+          "signature_hash": "bd6c2994071e0093f5303824f6526771e9d64465528a14ca96d50bf3d1c96e59"
+        }
+      },
+      "verifier_files": {
+        "tests/suite/html/mathml.typ": {
+          "content_hash": "2b9128ad7196bcac28110738d43dc1778a4f051be66a4c49ead69880a90c1509"
+        }
+      }
+    },
+    "operation.html::html_span_filled": {
+      "signatures": {
+        "crates::typst-html::src::rules::html_span_filled": {
+          "file": "crates/typst-html/src/rules.rs",
+          "signature_hash": "c500f9590c2c9de41855ac3d0f1070ac62e7c635c4ddc6cf15689d3eac870473"
+        }
+      },
+      "verifier_files": {
+        "tests/suite/text/raw.typ": {
+          "content_hash": "f563890df04b88eae737cfa3e13709548c98c8b9fa0aa1e1660f0e9ecfb5c1b9"
+        }
+      }
+    },
+    "operation.ide::analyze_expression": {
+      "signatures": {
+        "crates::typst-ide::src::analyze::analyze_expr": {
+          "file": "crates/typst-ide/src/analyze.rs",
+          "signature_hash": "940d2059715b3fcce192e466e6cb36b2bb76e16f75bbdda2e8c8691bee447929"
+        },
+        "crates::typst-ide::src::analyze::analyze_import": {
+          "file": "crates/typst-ide/src/analyze.rs",
+          "signature_hash": "ae1cb961d3a4b30de669b0c80d6e259a904db078aba3afbfa1e8b7a3b10d6150"
+        },
+        "crates::typst-ide::src::analyze::analyze_labels": {
+          "file": "crates/typst-ide/src/analyze.rs",
+          "signature_hash": "59d890f6ad1da2cad1add1e9371071eef680aaaac15c8588c1e60053a6aa0c2a"
+        }
+      }
+    },
+    "operation.ide::autocomplete": {
+      "signatures": {
+        "crates::typst-ide::src::complete::autocomplete": {
+          "file": "crates/typst-ide/src/complete.rs",
+          "signature_hash": "6476deda647b0a9ff0607e130504ea514866310703d3f7758c34e793d6845815"
+        }
+      },
+      "verifier_symbols": {
+        "crates::typst-ide::src::complete::tests::test_autocomplete_file_path": {
+          "file": "crates/typst-ide/src/complete.rs",
+          "signature_hash": "baa2c0c8ab9663a81ba45bc3cf0e5db093043cdf3c592363fedff90160d04998",
+          "body_hash": "cae00c433990eceb2051bc69621facda3b2cd292794fab370303644580dd2ccf"
+        },
+        "crates::typst-ide::src::complete::tests::test_autocomplete_hash_expr": {
+          "file": "crates/typst-ide/src/complete.rs",
+          "signature_hash": "91d7ed22f8c21c1fd0ad2c9d4a1bec5b937a0baac62b94c47b18c97f9c9bd546",
+          "body_hash": "5fa12cde8a8997600dbfaf37234f08f7d66ceda2d3f985200089a1a64a3b41ef"
+        },
+        "crates::typst-ide::src::complete::tests::test_autocomplete_packages": {
+          "file": "crates/typst-ide/src/complete.rs",
+          "signature_hash": "c9f95e8c4318e35d67cebb84b972c1a9d908674b95351f6e96a33e025805d27e",
+          "body_hash": "f3bb9292cd500ffec9e73677900f8246a33b4ee58307d97210df7c660d2db639"
+        },
+        "crates::typst-ide::src::complete::tests::test_autocomplete_ref_shorthand": {
+          "file": "crates/typst-ide/src/complete.rs",
+          "signature_hash": "cb2ad0a210b8de9c1bb32d622bb0697a69db3fe1e342b002d7d7aa8a4f2f1531",
+          "body_hash": "352d16d885b604f4b678ecdd6ead4c734bc265c45aa95bcab7bf45f612254eb9"
+        }
+      }
+    },
+    "operation.ide::goto_definition": {
+      "signatures": {
+        "crates::typst-ide::src::definition::definition": {
+          "file": "crates/typst-ide/src/definition.rs",
+          "signature_hash": "ff1275e8be8c4f9145f6fa7a56ee632344bfdd479b8e75bf94ac9bc5a200737f"
+        }
+      },
+      "verifier_symbols": {
+        "crates::typst-ide::src::definition::tests::test_definition_cross_file": {
+          "file": "crates/typst-ide/src/definition.rs",
+          "signature_hash": "f906209de29aa956a9d88b8c5b3b4445c3127d2995c5daba7b1127eb457d8c9d",
+          "body_hash": "435ecb86a5408a99c59486b6ba590627fb3628291fd76986137ad53f93959fc7"
+        },
+        "crates::typst-ide::src::definition::tests::test_definition_import": {
+          "file": "crates/typst-ide/src/definition.rs",
+          "signature_hash": "bbeae5c3d06dfe521441cb98ec8a0b3e107b99eb4aeef21e68b544e8329312b3",
+          "body_hash": "7c90928e778d6539f497e9fb79579f153599a8180276c2b1928356d3ad00f2ff"
+        },
+        "crates::typst-ide::src::definition::tests::test_definition_let": {
+          "file": "crates/typst-ide/src/definition.rs",
+          "signature_hash": "d8965a5c213e4c7e02208acc9d28bf740d61f7b69097fa19b825b09d514e7691",
+          "body_hash": "f5f2fd790f99567634bd8949666d994faa71972b919e67ac621d21a567890923"
+        },
+        "crates::typst-ide::src::definition::tests::test_definition_ref": {
+          "file": "crates/typst-ide/src/definition.rs",
+          "signature_hash": "1e185b78880505eda4d6e42d0e3a52adfab8bfab3d44b28f98d4a1d627d45139",
+          "body_hash": "ca563ebc0cf67e8d95ca26d9a7f6fa3b608dd63e87b56f640d82ffb057ce6485"
+        },
+        "crates::typst-ide::src::definition::tests::test_definition_std": {
+          "file": "crates/typst-ide/src/definition.rs",
+          "signature_hash": "c2fd5106b52aa4ac138986d43e1c427db395820e27d7683c7a13cbfe2f01233d",
+          "body_hash": "3769314aaf5076e6cdaa7b4e022f31367ce107e7eb6086efec21cb6cf9b46845"
+        }
+      }
+    },
+    "operation.ide::jump_source_preview": {
+      "signatures": {
+        "crates::typst-ide::src::jump::jump_from_click": {
+          "file": "crates/typst-ide/src/jump.rs",
+          "signature_hash": "7f9a5d885429b8ac1409c073be9d65f2f9331e66ddbf4e8527d6d4f1b894cc5d"
+        },
+        "crates::typst-ide::src::jump::jump_from_click_in_frame": {
+          "file": "crates/typst-ide/src/jump.rs",
+          "signature_hash": "dfdca65921cee528f545cfb47f34eab261854abe5ad99870fa23d18618618e9c"
+        },
+        "crates::typst-ide::src::jump::jump_from_cursor": {
+          "file": "crates/typst-ide/src/jump.rs",
+          "signature_hash": "e08ccc3ae6dd9477fb5f4e809640573f763ba1c5019cc147a0c277d94079f5d5"
+        }
+      },
+      "verifier_symbols": {
+        "crates::typst-ide::src::jump::tests::test_jump_from_click": {
+          "file": "crates/typst-ide/src/jump.rs",
+          "signature_hash": "f0a17dab528769457a1c807cbd5777aec468bb9fcc97c5ab51292ebd8bad5282",
+          "body_hash": "3b6c65160cccb997d2a576255102f50f9c6ee00bb1b9c1b98ff5fb78ce000cb4"
+        },
+        "crates::typst-ide::src::jump::tests::test_jump_from_click_html": {
+          "file": "crates/typst-ide/src/jump.rs",
+          "signature_hash": "cc286823d31f2566f4d8a0cc87ca984de9adec0278b68aa9d5dc7609abefeeab",
+          "body_hash": "9e94310973cf29c3d9e1474cbc91315b5bd624d5300e039cf6ab92770296cfd4"
+        },
+        "crates::typst-ide::src::jump::tests::test_jump_from_click_html_offset_units": {
+          "file": "crates/typst-ide/src/jump.rs",
+          "signature_hash": "dd105d03dc4414a0f6b5d5c5c332433fd9176b6db3801d0361b82a40a4541602",
+          "body_hash": "797710a2ffd26cec83492b25e5a843483d69062ac3303a0f0cfe296db01ffce9"
+        },
+        "crates::typst-ide::src::jump::tests::test_jump_from_click_transform_clip": {
+          "file": "crates/typst-ide/src/jump.rs",
+          "signature_hash": "c3a50b52a470f6f5e7005044613af7a86b4570f90a49a816ce99f9aa42a7fafe",
+          "body_hash": "77c8dae6f69e42e0f1809aa0ed78791d3e085a756c4110f8fcad1f2735b3732c"
+        },
+        "crates::typst-ide::src::jump::tests::test_jump_from_cursor": {
+          "file": "crates/typst-ide/src/jump.rs",
+          "signature_hash": "6220d7065a5183ac3b69564dc3ac810d83e0486e824c512370b49b137d047192",
+          "body_hash": "29f39b686dbde68f42438be80aac8bd863e8bb306e78276e36a66eb701a2b7fc"
+        }
+      }
+    },
+    "operation.ide::tooltip": {
+      "signatures": {
+        "crates::typst-ide::src::tooltip::tooltip": {
+          "file": "crates/typst-ide/src/tooltip.rs",
+          "signature_hash": "c50befe7acffdadd9df6eacb7d09efb708a59e6a1e1a43c187801c8166e66a95"
+        }
+      },
+      "verifier_symbols": {
+        "crates::typst-ide::src::tooltip::tests::test_tooltip": {
+          "file": "crates/typst-ide/src/tooltip.rs",
+          "signature_hash": "8c7481b6768ffc018b43e8fdadae5c0bcb11876f70bd63597a37200680130465",
+          "body_hash": "f4427df9bbf782189898d9454177c29253958484edccb01d797df4d8d360af2f"
+        },
+        "crates::typst-ide::src::tooltip::tests::test_tooltip_closure": {
+          "file": "crates/typst-ide/src/tooltip.rs",
+          "signature_hash": "b032b484072ed45531ee1eddfc161be4e32f9a9bc5cadaacdc4cb238f55941ba",
+          "body_hash": "613ebacf21f130cbba43f647b21c695836c8534ac439a30374f46b3372a78fdd"
+        },
+        "crates::typst-ide::src::tooltip::tests::test_tooltip_reference": {
+          "file": "crates/typst-ide/src/tooltip.rs",
+          "signature_hash": "c7bb2832ba3dab742802a588955ebcec0409b010dade21b3f0ee0d488158555b",
+          "body_hash": "ed0f9c4c5352d26d1a53ae4dfaabdacd906833e380e30f4e73d63b61fc1d7f6e"
+        },
+        "crates::typst-ide::src::tooltip::tests::test_tooltip_user_function": {
+          "file": "crates/typst-ide/src/tooltip.rs",
+          "signature_hash": "6a9c6d297548cb83edf921a513f90e541965616f96fb0c7bdf072ba7493ce5c3",
+          "body_hash": "cbac1a63f20842f2e159f43e3949479bb84512ff9a3e43950c40f2f7759fe10a"
+        }
+      }
+    },
+    "operation.introspection::analyze_convergence": {
+      "signatures": {
+        "crates::typst-library::src::introspection::convergence::analyze": {
+          "file": "crates/typst-library/src/introspection/convergence.rs",
+          "signature_hash": "86e1b543fc447794e4da7a315009df5cb038e7ac77a5ac48fb691f4b724f2902"
+        }
+      },
+      "verifier_files": {
+        "tests/suite/introspection/convergence.typ": {
+          "content_hash": "6a76d638f5c8c00a6850af5d826f5cf3e6e3067609cf35b8bf3aaeb69df242e4"
+        }
+      }
+    },
+    "operation.kit::load_file": {
+      "signatures": {
+        "crates::typst-kit::src::files::FileStore::file": {
+          "file": "crates/typst-kit/src/files.rs",
+          "signature_hash": "8a88b78f1a11a2c5792a19b0746619c63a635aa8da6d13d470624190877af501"
+        },
+        "crates::typst-kit::src::files::FileStore::source": {
+          "file": "crates/typst-kit/src/files.rs",
+          "signature_hash": "10161005195289a49ecaee4c2549c2bd24abacf1275ed1f0ef281fe634b244e5"
+        },
+        "crates::typst-kit::src::files::FsRoot::load": {
+          "file": "crates/typst-kit/src/files.rs",
+          "signature_hash": "b985fb44f78720660ba84c187d40419cb3593c38ef239f904f7c1e7f1481ff78"
+        }
+      },
+      "verifier_symbols": {
+        "crates::typst-kit::src::files::tests::test_file_store_bom": {
+          "file": "crates/typst-kit/src/files.rs",
+          "signature_hash": "b15100c1eecfe6fadd791d3bed6d8462603822c5fddae175b3197fec3252bd19",
+          "body_hash": "ff947fd3f540cfbf9ed153393e9a243af7fc5cda6798e0a7af36728be3c07661"
+        },
+        "crates::typst-kit::src::files::tests::test_file_store_cycles": {
+          "file": "crates/typst-kit/src/files.rs",
+          "signature_hash": "4059b8ccaa465313c0c6223a57840f0c06d9f4ea64a31ed58aa2149f9cc9af31",
+          "body_hash": "7c3d0e942b93603ec8512c312cc5e37b21106ad23083431428273be8c43d8dac"
+        },
+        "crates::typst-kit::src::files::tests::test_file_store_source_via_file": {
+          "file": "crates/typst-kit/src/files.rs",
+          "signature_hash": "26b676efcc8b61729573db6540390b5fbd9e044cccff0b96c7d218aca5edfb13",
+          "body_hash": "6210b524429a272e8d507149c8638366b166f0cb4ce22617e527c86759bcd4d7"
+        },
+        "crates::typst-kit::src::files::tests::test_file_store_storage_reuse": {
+          "file": "crates/typst-kit/src/files.rs",
+          "signature_hash": "48fb3b9b1b55dd838c07d4283954c71188cba6f521f0c7c5b695d8b587482374",
+          "body_hash": "01ad7cf582344b93414056f665e1d6fc2f82d9e28ff281eeed76e92a45796c81"
+        }
+      }
+    },
+    "operation.kit::obtain_package": {
+      "signatures": {
+        "crates::typst-kit::src::packages::SystemPackages::obtain": {
+          "file": "crates/typst-kit/src/packages.rs",
+          "signature_hash": "1915616fc10f60e7cc3d1c51f27ccbdad233c1ee294cee08b4cb71ceb717070b"
+        },
+        "crates::typst-kit::src::packages::UniversePackages::latest_version": {
+          "file": "crates/typst-kit/src/packages.rs",
+          "signature_hash": "5a8f25fc3e7c492f80d7da755e7c01ab2ca165acd28c1a35a6c0a3b65f49f36d"
+        },
+        "crates::typst-kit::src::packages::UniversePackages::package": {
+          "file": "crates/typst-kit/src/packages.rs",
+          "signature_hash": "45f69b2706c0373c6f2e6c42033209b886fe12203fef076da3f9d14693e2f54c"
+        }
+      },
+      "verifier_symbols": {
+        "crates::typst-cli::tests::smoke::test_package_resolved": {
+          "file": "crates/typst-cli/tests/smoke.rs",
+          "signature_hash": "e087948b06f6186ef75f5bd93a4d46603e3290d65db496caa2f3fd1d4e9257e4",
+          "body_hash": "669c137e6180a3495b6811ab827071ed300edefd33897f854245368cb8d81912"
+        },
+        "crates::typst-cli::tests::smoke::test_package_unresolved": {
+          "file": "crates/typst-cli/tests/smoke.rs",
+          "signature_hash": "b8725bb6720997e668d068e11fadf2d69efc82ee24cd638cc807bfb0f5a810d0",
+          "body_hash": "96940049ab74c3c412ad474dd7ad20c91b776671d94d2724ca05187caab53964"
+        },
+        "crates::typst-kit::src::packages::tests::lazy_deserialize_index": {
+          "file": "crates/typst-kit/src/packages.rs",
+          "signature_hash": "67ef05f31b78c575bca419f1f10fd6f591159c202caf24aeca80e25c8671b2a1",
+          "body_hash": "7c72db9f562b72a618c3f64d77378a39dbcc9a4ecfb3c98fa44f2159b1103556"
+        }
+      }
+    },
+    "operation.kit::serve_live_http": {
+      "signatures": {
+        "crates::typst-kit::src::server::HttpServer::new": {
+          "file": "crates/typst-kit/src/server.rs",
+          "signature_hash": "d3b8c20c5d3cdba98276717648d91bb72839aff70597ac3041de8833444762c9"
+        },
+        "crates::typst-kit::src::server::HttpServer::set_bundle": {
+          "file": "crates/typst-kit/src/server.rs",
+          "signature_hash": "4d31e2b17675be4cf73d0d5ddec69e8455524dfe7baf648fa34c665082a602dd"
+        },
+        "crates::typst-kit::src::server::HttpServer::set_html": {
+          "file": "crates/typst-kit/src/server.rs",
+          "signature_hash": "8c879c05c3eb85024d47761efab3dbf9c5a79050ae7217d7bd0da90e6f7aa412"
+        }
+      }
+    },
+    "operation.kit::store_package": {
+      "signatures": {
+        "crates::typst-kit::src::packages::FsPackages::store": {
+          "file": "crates/typst-kit/src/packages.rs",
+          "signature_hash": "e0f4da196d293f47ae1d4ddc1535e1ab23fbdd1a873fc2e9b6b72d1f61d6dda1"
+        },
+        "crates::typst-kit::src::packages::Tempdir::create": {
+          "file": "crates/typst-kit/src/packages.rs",
+          "signature_hash": "52de838d426cddbe766337058a41b3ccddb76a6f141fa7b5baa867ad0b26fbd4"
+        }
+      }
+    },
+    "operation.kit::watch_dependencies": {
+      "signatures": {
+        "crates::typst-kit::src::watcher::Watcher::update": {
+          "file": "crates/typst-kit/src/watcher.rs",
+          "signature_hash": "024631169a4650909a6f068c5b03dafb3a5a27cf681824cda99f5febf3fd43bc"
+        },
+        "crates::typst-kit::src::watcher::Watcher::wait": {
+          "file": "crates/typst-kit/src/watcher.rs",
+          "signature_hash": "020b785489c814da439c3b2c8bb73656c634e2377cea566d4186d95a1916843c"
+        }
+      }
+    },
+    "operation.layout::register_rules": {
+      "signatures": {
+        "crates::typst-layout::src::rules::register": {
+          "file": "crates/typst-layout/src/rules.rs",
+          "signature_hash": "aedbe40fa287f52a892623444a27fc11e4920d61a2fea5f3b29888d20149b296"
+        }
+      }
+    },
+    "operation.layout_flow::layout_frame": {
+      "signatures": {
+        "crates::typst-layout::src::flow::layout_frame": {
+          "file": "crates/typst-layout/src/flow/mod.rs",
+          "signature_hash": "e2336eb4bf0cb0e165f834f689ec41591d3d980a644ddc67939c10f2829c64a4"
+        }
+      },
+      "verifier_files": {
+        "tests/suite/layout/measure.typ": {
+          "content_hash": "50411cb0ae1b901ac0ef7c970ee044306233d6d4ce1031aec88effbe8274471e"
+        }
+      }
+    },
+    "operation.layout_grid::layout_grid": {
+      "signatures": {
+        "crates::typst-layout::src::grid::layout_grid": {
+          "file": "crates/typst-layout/src/grid/mod.rs",
+          "signature_hash": "0ccf791735d2a6f05731870f07ccd5b1beaf4e742b4d0235e13691020b644d6a"
+        }
+      },
+      "verifier_files": {
+        "tests/suite/layout/grid/headers.typ": {
+          "content_hash": "ee2392906168df2ac26d2c0c71314725db582bd3b4c984a4053d46689a7bde5e"
+        },
+        "tests/suite/layout/grid/rowspan.typ": {
+          "content_hash": "2e6b3eead288241aedcbe135d9c90efa95a4331ece786d71e117de0dc9096396"
+        }
+      }
+    },
+    "operation.layout_inline::layout_par": {
+      "signatures": {
+        "crates::typst-layout::src::inline::layout_par": {
+          "file": "crates/typst-layout/src/inline/mod.rs",
+          "signature_hash": "4b60dd9783612b788d6cb7dd26b8c9f3f1e8876f07e1aec51784d5f07d8058bc"
+        }
+      },
+      "verifier_files": {
+        "tests/suite/layout/inline/justify.typ": {
+          "content_hash": "715dbb6542edae4673ff95534fe65b34d4fc4930dd66c7049098f753d167b326"
+        },
+        "tests/suite/layout/inline/linebreak.typ": {
+          "content_hash": "20f5f7344ec3c8747782d286b4572e1f44e306306ab178950defe09f329415e6"
+        }
+      }
+    },
+    "operation.layout_pages::layout_document": {
+      "signatures": {
+        "crates::typst-layout::src::pages::layout_document": {
+          "file": "crates/typst-layout/src/pages/mod.rs",
+          "signature_hash": "92c3ae7c401b7e423a5b3257a767f899f4df86aee134c1ba88173b9ed37395eb"
+        }
+      },
+      "verifier_files": {
+        "tests/suite/layout/page.typ": {
+          "content_hash": "7e34ea8db68ac75d46440d9686820d126d4c88b1dbf23ed15c9c4031dbaaac43"
+        },
+        "tests/suite/layout/pagebreak.typ": {
+          "content_hash": "719ef16e579f3e5a253634752070357bbf1272c269f72ad90b1c8d08329d77b5"
+        }
+      }
+    },
+    "operation.loading::load_data": {
+      "signatures": {
+        "crates::typst-library::src::loading::Load::load": {
+          "file": "crates/typst-library/src/loading/mod.rs",
+          "signature_hash": "75396768732663ef130f453c36f21ab5fc14781b01423f20eaf555634e053057"
+        }
+      },
+      "verifier_files": {
+        "tests/suite/loading/json.typ": {
+          "content_hash": "a70c0d8820904dff7a6ca3e2f4608caed6cee23b061c6982882739bbe7014752"
+        }
+      }
+    },
+    "operation.model::generate_citations": {
+      "signatures": {
+        "crates::typst-library::src::model::bibliography::Works::generate_impl": {
+          "file": "crates/typst-library/src/model/bibliography.rs",
+          "signature_hash": "15aad8ac00a3c8727ce6f7379cecf5ed4f56a85f3f508a731c3a542378a1eb66"
+        }
+      },
+      "verifier_files": {
+        "tests/suite/model/cite.typ": {
+          "content_hash": "a4f2230ea88520a80a8db87e2aba4552fb073032319b323de3074fa08ce09ac3"
+        }
+      },
+      "verifier_symbols": {
+        "crates::typst-library::src::model::bibliography::tests::test_bibliography_load_builtin_styles": {
+          "file": "crates/typst-library/src/model/bibliography.rs",
+          "signature_hash": "652e93cf3a3b98a64f0c4a9cac73cc51e6a905f47bf74c02ac030cd73255cb78",
+          "body_hash": "19672b6d84e0a7913adbc6383f86090bd046d07b13cb6f748e9a1b331aea2360"
+        }
+      }
+    },
+    "operation.pdf::export_pdf": {
+      "signatures": {
+        "crates::typst-pdf::src::convert::convert": {
+          "file": "crates/typst-pdf/src/convert.rs",
+          "signature_hash": "21ee0f28c4370caf2f6bb0a80f6389e6ac63fb9b047ead64edadf1f3e945b9b0"
+        },
+        "crates::typst-pdf::src::lib::PdfOptions::resolve": {
+          "file": "crates/typst-pdf/src/lib.rs",
+          "signature_hash": "1ac9f27bebfd487a1af3cd2eb3a35e31d893ca28999e48bceade5e8ba84860ef"
+        },
+        "crates::typst-pdf::src::lib::pdf": {
+          "file": "crates/typst-pdf/src/lib.rs",
+          "signature_hash": "9b5a47a0db1f0549c25603f6a29fb67458762803190cb0d04bf27a8e2af75438"
+        }
+      },
+      "verifier_files": {
+        "tests/suite/pdf/validation.typ": {
+          "content_hash": "6fad1b7dc5dd66d2926a1408551c8a6c067d34d3fc1267ff0efe3e7da3a329ea"
+        }
+      },
+      "verifier_symbols": {
+        "crates::typst-cli::tests::smoke::test_compile_pdf_tagged_and_pages": {
+          "file": "crates/typst-cli/tests/smoke.rs",
+          "signature_hash": "d745232a95645b84139b13bf840134bf996202471a7f53695834a0f131ce39fa",
+          "body_hash": "fe88d061368dc5a4f464c1022e0b2289b51b862af565f6920ddb5d059fde2ddd"
+        }
+      }
+    },
+    "operation.pdf_tags::build_tag_tree": {
+      "signatures": {
+        "crates::typst-pdf::src::tags::handle_start": {
+          "file": "crates/typst-pdf/src/tags/mod.rs",
+          "signature_hash": "8b73d2db51413cd60986fd7921e3ce63ef8861a0c115aa0e32d135a359392768"
+        },
+        "crates::typst-pdf::src::tags::resolve::resolve": {
+          "file": "crates/typst-pdf/src/tags/resolve/mod.rs",
+          "signature_hash": "c7763f3ea6eb4ccdb138fa56f2f91145cd03df69622cd8b550f82be6d3724a90"
+        }
+      },
+      "verifier_files": {
+        "tests/suite/pdftags/heading.typ": {
+          "content_hash": "0cdd6fc04d5c8a0ca7e56de9dc662bf04a1cfdca35fa0cba1896ab3172740f7f"
+        },
+        "tests/suite/pdftags/table.typ": {
+          "content_hash": "73f69320fa61299b38dd059a2a4eafbb867b83baefd6cd93b8934865e9db2d00"
+        }
+      }
+    },
+    "operation.realize::realize": {
+      "signatures": {
+        "crates::typst-realize::src::lib::realize": {
+          "file": "crates/typst-realize/src/lib.rs",
+          "signature_hash": "048833eb344f486c1366024bfecca2557b2e4450f55a90d8e0907766cfa09771"
+        }
+      },
+      "verifier_files": {
+        "tests/suite/styling/show-set.typ": {
+          "content_hash": "2edf6652d670834f1a0106f2539e00624e93d5ecf8070f348736f50586ffa571"
+        },
+        "tests/suite/styling/show.typ": {
+          "content_hash": "99afd3a76f933274031ef64e545b1893dfdec579f9cdfde247eb082fb9fc0dfa"
+        }
+      }
+    },
+    "operation.render::render_png": {
+      "signatures": {
+        "crates::typst-render::src::lib::render": {
+          "file": "crates/typst-render/src/lib.rs",
+          "signature_hash": "da7a4be5b11715fdd67fc49c24699d7114c29020d7a00c715e6b3b1f1759e70e"
+        }
+      },
+      "verifier_files": {
+        "tests/src/output.rs": {
+          "content_hash": "d2ecbb820dca3fe56091f5e8d4e1f8ef991fece3e97a0958c783eda949268e9f"
+        }
+      },
+      "verifier_symbols": {
+        "crates::typst-cli::tests::smoke::test_compile_png_default_ppi": {
+          "file": "crates/typst-cli/tests/smoke.rs",
+          "signature_hash": "f3a76ce4b1cdcab2e3ef1f610326f5587ee98d28b53c63d15ba935b2d44fef6c",
+          "body_hash": "9f89b598fb5271ec74c2845af8155f723abdadc2c85a06fe923b6d2cbcc23ae9"
+        }
+      }
+    },
+    "operation.svg::export_svg": {
+      "signatures": {
+        "crates::typst-svg::src::lib::svg": {
+          "file": "crates/typst-svg/src/lib.rs",
+          "signature_hash": "9202a8c568b6da40a70df807dead2ef32fa8a10148dc9bf722e0aa42bdb05637"
+        }
+      },
+      "verifier_files": {
+        "tests/src/output.rs": {
+          "content_hash": "d2ecbb820dca3fe56091f5e8d4e1f8ef991fece3e97a0958c783eda949268e9f"
+        }
+      }
+    },
+    "operation.syntax::edit_source": {
+      "signatures": {
+        "crates::typst-syntax::src::reparser::reparse": {
+          "file": "crates/typst-syntax/src/reparser.rs",
+          "signature_hash": "99a5b26b500fa414478c92591df33288ec1bd60e589c4982dce0bdbe5aef565c"
+        },
+        "crates::typst-syntax::src::source::Source::edit": {
+          "file": "crates/typst-syntax/src/source.rs",
+          "signature_hash": "b8918f4e7044440f86668174fc620fcd6231086b167f13d2a2f14901a081ae61"
+        }
+      },
+      "verifier_symbols": {
+        "crates::typst-syntax::src::lines::tests::test_source_file_edit": {
+          "file": "crates/typst-syntax/src/lines.rs",
+          "signature_hash": "291b0b215e5192ebc32b8c25b0945bb7f74c8a9f1daa389378a50731968ac10c",
+          "body_hash": "7d35dbff853d267288cc1daa5ec588259d57626321eac1563e786b617c47b20a"
+        },
+        "crates::typst-syntax::src::reparser::tests::test_reparse_block": {
+          "file": "crates/typst-syntax/src/reparser.rs",
+          "signature_hash": "187138bdc3450b49d7407f0751d8f6ab46ca978b468ecd80ca48119c7c5a20d2",
+          "body_hash": "cc5a623e5834619de8b43e02d287598e4c5ff75058b5f3c934d61ac054f7b87c"
+        },
+        "crates::typst-syntax::src::reparser::tests::test_reparse_markup": {
+          "file": "crates/typst-syntax/src/reparser.rs",
+          "signature_hash": "5c5bcd624f625a94e08deb207bcf166a98224071b9c82dc968bbd58a0315fbe9",
+          "body_hash": "3b82096bf7f55d718e0e9a63aea8cca822e13efbc11ab110f4b4f9a501a60399"
+        }
+      }
+    },
+    "operation.syntax::parse": {
+      "signatures": {
+        "crates::typst-syntax::src::parser::parse": {
+          "file": "crates/typst-syntax/src/parser.rs",
+          "signature_hash": "96ef6de1a8891bbb1cb501f30b5e453baaa39466adea02a4f1bcec7b846ea03e"
+        },
+        "crates::typst-syntax::src::parser::parse_code": {
+          "file": "crates/typst-syntax/src/parser.rs",
+          "signature_hash": "0cdce8912e4eb4833d1a2599a78892724be11b2f9634bf2ece8d6b7a48127c0b"
+        },
+        "crates::typst-syntax::src::parser::parse_math": {
+          "file": "crates/typst-syntax/src/parser.rs",
+          "signature_hash": "989b89c07ad60b0b6a674b3d54c7b83ef8dfd74bd6ded32d4391418bb3db1c58"
+        }
+      }
+    },
+    "operation.timing::export_chrome_trace": {
+      "signatures": {
+        "crates::typst-timing::src::lib::export_json": {
+          "file": "crates/typst-timing/src/lib.rs",
+          "signature_hash": "c402ef146a4d2881ab99a5c41c87de045728fba9a665f289d141cbf6423794d8"
+        }
+      }
+    },
+    "operation.timing::record_scope": {
+      "signatures": {
+        "crates::typst-timing::src::lib::TimingScope::with_span": {
+          "file": "crates/typst-timing/src/lib.rs",
+          "signature_hash": "19c1a07214db6b0b7231927b0f1c16311f5d9bb1d815f320c0fd3b8b812e380d"
+        },
+        "crates::typst-timing::src::lib::disable": {
+          "file": "crates/typst-timing/src/lib.rs",
+          "signature_hash": "6cbb653db49033deae3836bb242da3c8ac810f56882045b8cf1436e110272055"
+        },
+        "crates::typst-timing::src::lib::enable": {
+          "file": "crates/typst-timing/src/lib.rs",
+          "signature_hash": "4e42aaeae63c67785358c2d7d006c6711fcbd0fb64e718f4bd445e42ac0e9818"
+        }
+      }
+    },
+    "operation.typst::compile": {
+      "signatures": {
+        "crates::typst::src::lib::compile": {
+          "file": "crates/typst/src/lib.rs",
+          "signature_hash": "187e3c72ae395fb471439fba53bdfb08ba9e8cbfbef4e94a1ce37618d705f577"
+        },
+        "crates::typst::src::lib::compile_impl": {
+          "file": "crates/typst/src/lib.rs",
+          "signature_hash": "ce879affb3a1b91fd3a5c8564248662e8466494f1ec4dd4b591ef927d95c4093"
+        },
+        "crates::typst::src::lib::warn_or_error_for_html": {
+          "file": "crates/typst/src/lib.rs",
+          "signature_hash": "62d374a694390cd3a7021336732042ba0e459e903b6887973dd9c859c7454fb3"
+        }
+      },
+      "verifier_symbols": {
+        "crates::typst::src::lib::tests::formats": {
+          "file": "crates/typst/src/lib.rs",
+          "signature_hash": "f35244cc5f94c5c7e6beb14eaab0732cb31e1d066bf987d359430e0340491819",
+          "body_hash": "c5726b028dd7de9657044871b1077f57ebcf5f9c544e8ca34a6765226f181b58"
+        }
+      }
+    },
+    "operation.typst::trace": {
+      "signatures": {
+        "crates::typst::src::lib::trace": {
+          "file": "crates/typst/src/lib.rs",
+          "signature_hash": "bf79e432380bf4b638bb4e40ab4ee190786e9e839b6252234ea6db2e17d55181"
+        }
+      },
+      "verifier_symbols": {
+        "crates::typst-ide::src::tooltip::tests::test_tooltip_closure": {
+          "file": "crates/typst-ide/src/tooltip.rs",
+          "signature_hash": "b032b484072ed45531ee1eddfc161be4e32f9a9bc5cadaacdc4cb238f55941ba",
+          "body_hash": "613ebacf21f130cbba43f647b21c695836c8534ac439a30374f46b3372a78fdd"
+        }
+      }
+    },
+    "operation.utils::intern_pico_str": {
+      "signatures": {
+        "crates::typst-utils::src::pico::PicoStr::constant": {
+          "file": "crates/typst-utils/src/pico.rs",
+          "signature_hash": "be2cda515003f16b2b493a01052601d7f8264b3ab5a1bb29204c6bc4b8a35984"
+        },
+        "crates::typst-utils::src::pico::PicoStr::intern": {
+          "file": "crates/typst-utils/src/pico.rs",
+          "signature_hash": "ccb3a2476927c35c7b85328079213a48a53d828f847ca014e7ad58ccb7739402"
+        },
+        "crates::typst-utils::src::pico::PicoStr::resolve": {
+          "file": "crates/typst-utils/src/pico.rs",
+          "signature_hash": "c93ebd0bf59ed0613af9a74aeaeebf1b4d9303f713cff7ab3bbda144a6bffba1"
+        }
+      },
+      "verifier_symbols": {
+        "crates::typst-utils::src::pico::tests::test_exception_find": {
+          "file": "crates/typst-utils/src/pico.rs",
+          "signature_hash": "2b9c086a8562dcc6c1413ab25e5c97e1f7b749f2a01c11aaa9cb735b0332bab4",
+          "body_hash": "f51708d1c88d2e3f3340b410eadf1bfc7c9dca9be9d4ad7c2238a918e9479c31"
+        },
+        "crates::typst-utils::src::pico::tests::test_pico_str": {
+          "file": "crates/typst-utils/src/pico.rs",
+          "signature_hash": "3688df91b423d4c889c3e9addf1ab43daa9be126a269662815614d469c660384",
+          "body_hash": "e2eaa1ba4ecdfe0fc83f76656f756e1d474b7511dd997aaa4d1140e4883eb158"
+        }
+      }
+    },
+    "operation.visualize::decode_image": {
+      "signatures": {
+        "crates::typst-library::src::visualize::image::Image::new_impl": {
+          "file": "crates/typst-library/src/visualize/image/mod.rs",
+          "signature_hash": "ba65806c7290e4c2df5f8ea2560ae8f9e80c7f038f7a390cff2a4d02d6110928"
+        }
+      },
+      "verifier_files": {
+        "tests/suite/visualize/image.typ": {
+          "content_hash": "631c5e24c58278fdfd2863eb84772e7d27855e3b16c191a635fbda6482359ac5"
+        }
+      }
+    },
+    "config.library::feature_a11y_extras": {
+      "signatures": {
+        "crates::typst-library::src::lib::Feature": {
+          "file": "crates/typst-library/src/lib.rs",
+          "signature_hash": "387a636b6fb7d8c4db52a9ee25f9b659dacf75a45990034084688a60a358e84e"
+        }
+      }
+    },
+    "config.library::feature_bundle": {
+      "signatures": {
+        "crates::typst-library::src::lib::Feature": {
+          "file": "crates/typst-library/src/lib.rs",
+          "signature_hash": "387a636b6fb7d8c4db52a9ee25f9b659dacf75a45990034084688a60a358e84e"
+        }
+      }
+    },
+    "config.library::feature_html": {
+      "signatures": {
+        "crates::typst-library::src::lib::Features::is_enabled": {
+          "file": "crates/typst-library/src/lib.rs",
+          "signature_hash": "b4592dc682f0ecb33ee25d73e1da7b3c3c1928bec0aa84f41d6ebdb83a9c30c1"
+        }
+      }
+    }
+  }
+}

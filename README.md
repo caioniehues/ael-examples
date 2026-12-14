@@ -24,12 +24,12 @@
 
 ---
 
-Every specification in this repository is hosted live in the **AEL Workbench** on [ael.sh](https://ael.sh) with nothing installed. Open **[SQLite](https://ael.sh/w/sqlite)**, **[Redis](https://ael.sh/w/redis)**, **[Tokio](https://ael.sh/w/tokio)**, or **[Preact](https://ael.sh/w/preact)** directly in your browser to inspect their system maps, forbidden boundaries, edit contracts, and `.ael/` source side by side.
+Every specification in this repository is hosted live in the **AEL Workbench** on [ael.sh](https://ael.sh) with nothing installed. Open **[SQLite](https://ael.sh/w/sqlite)**, **[Redis](https://ael.sh/w/redis)**, **[Tokio](https://ael.sh/w/tokio)**, **[Preact](https://ael.sh/w/preact)**, or **[Typst](https://ael.sh/w/typst)** directly in your browser to inspect their system maps, forbidden boundaries, edit contracts, and `.ael/` source side by side.
 
 - **Browse live on `ael.sh`:** Every example is served interactively at `ael.sh/w/<name>` with the full system map, dependency graph, edit contracts, and linked source files.
-- **Four production codebases:** Full specifications for SQLite, Redis, Tokio, and Preact across C, Rust, and TypeScript/JavaScript, with every production file owned by its subsystem and zero catch-all root components.
+- **Five production codebases:** Full specifications for SQLite, Redis, Tokio, Preact, and Typst across C, Rust, and TypeScript/JavaScript, with every production file owned by its subsystem and zero catch-all root components.
 - **Verified against upstream source:** Every spec passes `ael check --strict --depth` with zero errors, zero warnings, zero depth advisories, 100% public symbol coverage, and `.ael/ael.lock` in sync.
-- **Repo-local domain rules & upstream tests:** Each system extends the 13 core AEL kinds under `.ael/ext/*.k` with compile-time `check:` rules and binds verifiers directly to its upstream test suite (Tcl, Loom, C self-tests, Karma/Vitest).
+- **Repo-local domain rules & upstream tests:** Each system extends the 13 core AEL kinds under `.ael/ext/*.k` with compile-time `check:` rules and binds verifiers directly to its upstream test suite (Tcl, Loom, C self-tests, Karma/Vitest, Typst suite/Miri/fuzz).
 
 ## Examples
 
@@ -39,6 +39,7 @@ Every specification in this repository is hosted live in the **AEL Workbench** o
 | [**Redis**](./redis/) | [`ael.sh/w/redis`](https://ael.sh/w/redis) | C | [`redis/redis@e88f6acb`](https://github.com/redis/redis/tree/e88f6acb94c77c9a5b81f0b2a8bd132b2a5c3d3c) | 469 | 212 | 5,006 / 5,006 (100%) | 306 / 306 |
 | [**Tokio**](./tokio/) | [`ael.sh/w/tokio`](https://ael.sh/w/tokio) | Rust | [`tokio-rs/tokio@553cc3b1`](https://github.com/tokio-rs/tokio/tree/553cc3b194df875cac8736473e1f01cf3e40a660) | 239 | 55 | 1,095 / 1,095 (100%) | 137 / 137 |
 | [**Preact**](./preact/) | [`ael.sh/w/preact`](https://ael.sh/w/preact) | JS / TS | [`preactjs/preact@b17a9323`](https://github.com/preactjs/preact/tree/b17a932342bfdeeaf1dc0fbe4f436c83e258d6c8) | 128 | 28 | 125 / 125 (100%) | 80 / 80 |
+| [**Typst**](./typst/) | [`ael.sh/w/typst`](https://ael.sh/w/typst) | Rust | [`typst/typst@1af45c67`](https://github.com/typst/typst/tree/1af45c6794f447ea298468aaf4fe651997987d3d) | 191 | 59 | 3,761 / 3,761 (100%) | 107 / 107 |
 
 ### What each specification covers
 
@@ -46,6 +47,7 @@ Every specification in this repository is hosted live in the **AEL Workbench** o
 - **[Redis](./redis/):** Full 33-component server, CLI, Sentinel, and Cluster model with zero-server-dependency leaf libraries (`platform`, `containers`, `anet`, `ae`), manifest-tracked multi-part AOF and RDB durability, PSYNC2 replication, I/O-thread barriers, and typed `RedisOp`, `DiskFormat`, `WireFormat`, `RedisConfig`, and `RedisState` extensions with compile-time handoff, COW, and crash-commit gates.
 - **[Tokio](./tokio/):** Lock-free atomic bitfield task state (`ext.AtomicBitfieldState`), `!Send` `LocalSet` affinity enforcement (`ext.LocalTaskOperation`), cancellation-safety contracts (`ext.AsyncOp`), nested `Park` driver stack (`ext.DriverOp`), and compile-time Cargo feature flags (`ext.FeatureFlag`).
 - **[Preact](./preact/):** Recursive DOM reconciler and hydration rules (`ext.ReconcilerOp`), positional hook ordering (`ext.HookOp`), addon chaining invariants (`ext.OptionsHook`), React 16.8 compat divergence tracking (`ext.CompatAdapter`), and package export contracts (`ext.PublicExport`).
+- **[Typst](./typst/):** Four-phase incremental compiler workspace (`syntax` -> `eval` -> `realize` -> `layout` -> `exporters`), `World` isolation from host I/O, `Routines` dynamic-linking table (`ext.RoutineOp`), comemo memoization contracts (`ext.PhaseOp`), bounded introspection fixpoint and recursion guards (`ext.BoundedRecursion`), sandboxed `wasmi` plugins, PDF/A & PDF/UA validation (`ext.ExportOp`), IDE tracing, and feature-gated host toolkit (`ext.LanguageFeature`, `ext.CargoFeature`).
 
 ## Try locally
 
@@ -170,7 +172,7 @@ Pull requests adding or updating a specification should pass `ael check --strict
 
 - **Core repository:** [0xff-ai/ael](https://github.com/0xff-ai/ael)
 - **Web docs:** [ael.sh/docs](https://ael.sh/docs)
-- **Hosted Workbench:** [SQLite](https://ael.sh/w/sqlite), [Redis](https://ael.sh/w/redis), [Tokio](https://ael.sh/w/tokio), [Preact](https://ael.sh/w/preact), and [AEL itself](https://ael.sh/w/self)
+- **Hosted Workbench:** [SQLite](https://ael.sh/w/sqlite), [Redis](https://ael.sh/w/redis), [Tokio](https://ael.sh/w/tokio), [Preact](https://ael.sh/w/preact), [Typst](https://ael.sh/w/typst), and [AEL itself](https://ael.sh/w/self)
 
 ## License
 
